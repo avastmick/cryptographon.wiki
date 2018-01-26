@@ -1,1 +1,1 @@
-How to
+[Setup](Setup.md)
