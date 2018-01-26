@@ -1,1 +1,1 @@
-[[Setup.md]]
+[Setup.md]
