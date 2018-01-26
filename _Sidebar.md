@@ -1,1 +1,1 @@
-[Setup][Setup.md]
+[[__TOC__]]
