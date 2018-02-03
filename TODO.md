@@ -10,6 +10,6 @@
 ## Project
 
 - [x] Cipher-one. A simple cipher using a secret that encodes or decodes a message
-- [ ] Cipher-two. A simple cipher that allows secret sharing between discrete parties, i.e. solves the most glaring problem of Cipher-one
+- [x] Cipher-two. A simple cipher that allows secret sharing between discrete parties, i.e. solves the most glaring problem of Cipher-one
 - [ ] Cipher-three. Creates an encryption key for each message, so not a text-based secret, i.e. solves the most glaring problem of Cipher-two.
 - [ ] Cipher-four. Creates a public and private key to simplify sharing, i.e. solves the most glaring problem of Cipher-three.
