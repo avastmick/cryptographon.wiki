@@ -1,8 +1,22 @@
 # Setting up Cryptographon
 
+## Just Learning? Binaries or online
+
+In time all of the code and apps will run online, or there will be binaries that can be downloaded from the project [Releases](https://github.com/avastmick/cryptographon/releases) page for your machine (Linux, Windows, even MacOS)
+
+Right now you can go to [Trinket.io](https://trinket.io/python/6569723a94) and run `cipher-one` and `cipher-two`
+
+The best way to do this is to use releases - you don't really want the code, you just want to use the code, right?
+
+Please be patient, though please, the site is new and not fully bedded in yet.
+
+Full instructions for use will be in the [docs page](https://avastmick.github.io/cryptographon/)
+
 ## For coding
 
 ### Repository
+
+If you want to really play with `Cryptographon` fork the repo and hack away!
 
 First up fork this repository:
 
@@ -22,10 +36,17 @@ Copy the URL and on your machine run:
 git clone <YOUR-URL>
 ```
 
+### Contributing? CI, Code Coverage and formatting
 
-### CI and Code Coverage
+The project requires:
 
-You need to set up accounts on:
+- Greater than 90% code coverage - the code has unit tests that cover 90% of the code
+- Each language (`Python` and `Rust`) is formatted according to standards
+  - For `Python`, run ???
+  - For `Rust`, run `rustfmt` - ``cargo fmt --all``
+- ***All*** tests pass
+
+~~You need to set up accounts on~~: This is going to change, see [TODO](TODO.md)
 
 - [CircleCI](https://circleci.com)
 - [CodeCov.io](https://codecov.io)
@@ -35,12 +56,3 @@ To run the tests and see if you have retained the code coverage ``>95%`` you nee
 ![CodeCov Config](imgs/CodeCov.png)
 
 When you've set up your Codecov.io account and linked your Fork of ``Cryptographon`` you will be provided a new token, paste it in, replacing the ``upstream`` value that is there.
-
-
-## For learning
-
-The best way to do this is to use releases - you don't really want the code, you just want to use the code, right?
-
-See the [Releases](https://github.com/avastmick/cryptographon/releases) page. Please be patient and the site is new and not fully bedded in yet.
-
-The instructions for use will be in the [docs page](https://avastmick.github.io/cryptographon/)
