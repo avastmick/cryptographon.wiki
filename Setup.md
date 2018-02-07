@@ -41,10 +41,12 @@ git clone <YOUR-URL>
 The project requires:
 
 - Greater than 90% code coverage - the code has unit tests that cover 90% of the code
-- Each language (`Python` and `Rust`) is formatted according to standards
-  - For `Python`, run ???
-  - For `Rust`, run `rustfmt` - ``cargo fmt --all``
-- ***All*** tests pass
+- Each language (`Python` and `Rust`) is formatted according to language standards:
+  - For `Python`, run [yapf](https://github.com/google/yapf):
+    - ``python -m yapf --recursive cipher-one cipher-two -i``
+  - For `Rust`, run [rustfmt](https://github.com/rust-lang-nursery/rustfmt):
+    - ``cargo fmt --all``
+- ***All*** tests **must** pass
 
 ~~You need to set up accounts on~~: This is going to change, see [TODO](TODO.md)
 
