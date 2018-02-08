@@ -10,7 +10,7 @@ The best way to do this is to use releases - you don't really want the code, you
 
 Please be patient, though please, the site is new and not fully bedded in yet.
 
-Full instructions for use will be in the [docs page](https://avastmick.github.io/cryptographon/)
+Full instructions for use will be in the [docs page](https://avastmick.github.io/cryptographon/), that is just a holding page, but will expand out in time.
 
 ## For coding
 
@@ -40,7 +40,7 @@ git clone <YOUR-URL>
 
 The project requires:
 
-- Greater than 90% code coverage - the code has unit tests that cover 90% of the code
+- Greater than 90% code coverage - the code must have unit tests that cover 90% of the code, or more
 - Each language (`Python` and `Rust`) is formatted according to language standards:
   - For `Python`, run [yapf](https://github.com/google/yapf):
     - ``python -m yapf --recursive cipher-one cipher-two -i``
