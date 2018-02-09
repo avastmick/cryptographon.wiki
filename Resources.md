@@ -12,16 +12,23 @@ Also, have a look at those on Khan Academy, they are great:
 
 [Journey in Cryptography](https://www.khanacademy.org/computing/computer-science/cryptography)
 
+Also:
+
+[Practical Cryptography](http://practicalcryptography.com/)
+
 This site also intends to provide [Useful Cryptographic Resources](https://blog.cryptographyengineering.com/useful-cryptography-resources/), it does, but its list is heavyweight.
 
 There is also the [Crypto Stackexchange](https://crypto.stackexchange.com/), at this point, it terrifies me for the level of knowledge required and the jargon used, but the forum regulars do seem patient with those with less / no knowledge.
+
+## Cipher Code
+
+Of course, there are already code libraries and projects that do a lot of what the code in `Cryptographon` is doing. For example: [Picipher](http://pycipher.readthedocs.io/en/master/), a Python-based library that implements many of the classical ciphers.
 
 ## Cipher Machines
 
 The mechanical cipher machines that came before digital encryption methods were an engineering marvel! Just look at this:
 
 - [M-209](https://en.wikipedia.org/wiki/M-209)
-
 
 ## Primers and introductions
 

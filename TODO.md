@@ -17,12 +17,35 @@
 
 ## Project guts
 
-- [X] Cipher-one. A simple cipher using a secret that encodes or decodes a message
+### Simple substitution cipher
+
+- [X] Cipher-one. A simple substitution cipher using a secret that encodes or decodes a text message as numbers (the girl's original)
+  - [ ] More detail on what is wrong with this - lack of secrecy
 - [X] Cipher-two. A simple cipher that allows secret sharing between discrete parties, i.e. solves the most glaring problem of Cipher-one
 - [ ] Cipher-three. A complete text lexicon, including special characters, numbers etc.
-- [ ] Cipher-four. Look at how breakable the Cipher-three code is.
-- [ ] Cipher-five. Look at how shareable the keycode is for cipher-four.
+  - [ ] Now we have a means to create a full text, but the problems are it is crackable
+- [ ] Look at how breakable the Cipher-three code is. Let's break it!
+  - [ ] Create a script that looks at the cipher-text finger-print
+
+### The Caesar Cipher
+
+- [ ] The [Caesar Cipher](https://en.wikipedia.org/wiki/Caesar_cipher) - the historical code that was used for hundreds of years, broken due to language frequency
+  - [ ] Create a game to reproduce - a simple cardboard wheel that shifts the lexicon
+  - [ ] How about making this in HTML5
+- [ ] Let's break it. The same issues exist for the `Cipher-three` code
+
+### Unbreakable codes
+
+- [ ] How to create a [one-time pad](https://en.wikipedia.org/wiki/One-time_pad) - practically unbreakable, but how to share the secret key?
+- [ ] Cipher-four. An implementation of the `one-time pad`
+
+### Public / private keys
+
+- [ ] Cipher-five. Look at how shareable the keycode is for `cipher-four`.
 - [ ] Cipher-six. Public-private key encryption
+
+### Optimisation and the future... who knows
+
 - [ ] Speed comparisons
 - [ ] Different algortithms
 - [ ] Quantum proof algorithms
