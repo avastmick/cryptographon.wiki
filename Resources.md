@@ -22,7 +22,13 @@ There is also the [Crypto Stackexchange](https://crypto.stackexchange.com/), at 
 
 ## Cipher Code
 
-Of course, there are already code libraries and projects that do a lot of what the code in `Cryptographon` is doing. For example: [Picipher](http://pycipher.readthedocs.io/en/master/), a Python-based library that implements many of the classical ciphers.
+Of course, there are already code libraries and projects that do a lot of what the code in `Cryptographon` is doing.
+
+For example:
+
+- [Picipher](http://pycipher.readthedocs.io/en/master/), a Python-based library that implements many of the classical ciphers.
+- [Cipher Crypt](https://github.com/arosspope/cipher-crypt), a Rust-based library that also implements the classical ciphers. @avastmick implemented the ADFGVX cipher recently and pushed to the project.
+- TODO: find something similar for `JavaScript`.
 
 ## Cipher Machines
 
